@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Expense Tracker launcher icon: wallet with a card and a coin (fits the adaptive-icon safe zone) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- card sticking out of the wallet -->
+    <path android:fillColor="#FFF7BD48" android:pathData="M40,31 H64 A4,4 0 0 1 68,35 V43 A4,4 0 0 1 64,47 H40 A4,4 0 0 1 36,43 V35 A4,4 0 0 1 40,31 Z"/>
+    <!-- wallet body -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M36,39 H72 A7,7 0 0 1 79,46 V68 A7,7 0 0 1 72,75 H36 A7,7 0 0 1 29,68 V46 A7,7 0 0 1 36,39 Z"/>
+    <!-- wallet flap / clasp -->
+    <path android:fillColor="#FF74F8E5" android:pathData="M65,50 H77 A5,5 0 0 1 82,55 V59 A5,5 0 0 1 77,64 H65 A5,5 0 0 1 60,59 V55 A5,5 0 0 1 65,50 Z"/>
+    <!-- clasp button -->
+    <path android:fillColor="#FF006A60" android:pathData="M64.8,57 A3.2,3.2 0 1 1 71.2,57 A3.2,3.2 0 1 1 64.8,57 Z"/>
+    <!-- stitch line -->
+    <path android:fillColor="#FFB1CCC6" android:pathData="M35,44 H55 A1,1 0 0 1 56,45 V45 A1,1 0 0 1 55,46 H35 A1,1 0 0 1 34,45 V45 A1,1 0 0 1 35,44 Z"/>
+</vector>
